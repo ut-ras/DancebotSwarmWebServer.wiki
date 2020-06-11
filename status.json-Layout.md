@@ -1,20 +1,20 @@
 A generalized format is provided below.
 ```
 {
+    "robot_type": STRING,
+    "num_connected": INTEGER,
     "robots": {
-        "num_connected": INTEGER,
         "ROBOT_ID": {
-              "robot_type": STRING,
               "robot_state": STRING,
               "robot_eye_color": STRING,
               "robot_expression": STRING
         },
         "ROBOT_ID": {
-              "robot_type": STRING,
               "robot_state": STRING,
               "robot_eye_color": STRING,
               "robot_expression": STRING
-        }
+        },
+        ...
     }
 }
 ```
